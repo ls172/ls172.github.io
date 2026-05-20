@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>减脂餐食谱</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- 顶部固定导航栏 -->
+    <header class="headerWrap">
+        <div class="header">
+            <a class="logo" href="#"><img src="images/loge.png" alt="减脂餐食谱"></a>
+            <nav class="nav">
+                <a href="index.html" class="nav-item active">主页</a>
+                <a href="recipes.html" class="nav-item">推荐食谱</a>
+                <a href="feedback.html" class="nav-item">服务与反馈</a>
+                <a href="notice.html" class="nav-item">公告</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 首屏轮播banner -->
+    <section class="banner">
+        <div class="banner-container">
+            <div class="banner-wrapper">
+                <div class="banner-slide active">
+                    <img src="images/1.jpg" alt="减脂餐">
+                    <div class="banner-content">
+                        <h2>吃对不怕胖，轻松健康瘦</h2>
+                        <p>科学配比，营养均衡，让减肥不再痛苦</p>
+                        <button class="banner-btn" onclick="location.href='recipes.html'">👉 立即查看专属食谱</button>
+                    </div>
+                </div>
+                <div class="banner-slide">
+                    <img src="images/2.jpg" alt="减脂餐">
+                    <div class="banner-content">
+                        <h2>科学配比减脂餐，好好吃饭也能掉秤</h2>
+                        <p>高蛋白、低GI、均衡营养，轻松享瘦</p>
+                        <button class="banner-btn" onclick="location.href='recipes.html'">👉 立即查看专属食谱</button>
+                    </div>
+                </div>
+                <div class="banner-slide">
+                    <img src="images/3.jpg" alt="减脂餐">
+                    <div class="banner-content">
+                        <h2>健康生活，从每一餐开始</h2>
+                        <p>告别节食，科学减脂，遇见更好的自己</p>
+                        <button class="banner-btn" onclick="location.href='recipes.html'">👉 立即查看专属食谱</button>
+                    </div>
+                </div>
+            </div>
+            <button class="banner-prev" onclick="prevBanner()">&#10094;</button>
+            <button class="banner-next" onclick="nextBanner()">&#10095;</button>
+            <div class="banner-indicators">
+                <span class="indicator active" onclick="goToBanner(0)"></span>
+                <span class="indicator" onclick="goToBanner(1)"></span>
+                <span class="indicator" onclick="goToBanner(2)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心亮点板块 -->
+    <main class="main-content">
+        <!-- 热门减脂餐推荐 -->
+        <section id="recipes" class="section">
+            <div class="section-header">
+                <h2><span class="icon">🔥</span> 热门减脂餐推荐</h2>
+                <p>精选优质减脂餐，科学配比，美味健康</p>
+            </div>
+            <div class="card-grid">
+                <div class="recipe-card" onclick="location.href='recipes.html'">
+                    <div class="card-image">
+                        <img src="images/1.jpg" alt="照烧鸡胸藜麦餐">
+                        <span class="calories">350 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>照烧鸡胸藜麦餐</h3>
+                        <div class="tags">
+                            <span class="tag">高蛋白</span>
+                            <span class="tag">低负担</span>
+                        </div>
+                        <p>嫩煎照烧鸡胸搭配软嫩滑蛋、清爽生菜和三色藜麦饭，低脂又饱腹，好吃不单调</p>
+                    </div>
+                </div>
+                <div class="recipe-card" onclick="location.href='recipes.html'">
+                    <div class="card-image">
+                        <img src="images/2.jpg" alt="青椒牛肉茄子饭">
+                        <span class="calories">320 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>青椒牛肉茄子饭</h3>
+                        <div class="tags">
+                            <span class="tag">高蛋白</span>
+                            <span class="tag">高纤维</span>
+                        </div>
+                        <p>青椒炒牛肉搭配肉末茄子，配白米饭，荤素均衡，少油版做法也能还原家常风味</p>
+                    </div>
+                </div>
+                <div class="recipe-card" onclick="location.href='recipes.html'">
+                    <div class="card-image">
+                        <img src="images/3.jpg" alt="番茄滑蛋虾仁牛肉碗">
+                        <span class="calories">380 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>番茄滑蛋虾仁牛肉碗</h3>
+                        <div class="tags">
+                            <span class="tag">高蛋白</span>
+                            <span class="tag">优质碳水</span>
+                        </div>
+                        <p>番茄滑蛋搭配香煎虾仁和嫩炒牛肉，配紫米饭，一口吃到多种蛋白质，满足感超强</p>
+                    </div>
+                </div>
+                <div class="recipe-card" onclick="location.href='recipes.html'">
+                    <div class="card-image">
+                        <img src="images/4.jpg" alt="番茄牛肉炖菜饭">
+                        <span class="calories">300 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>番茄牛肉炖菜饭</h3>
+                        <div class="tags">
+                            <span class="tag">低卡</span>
+                            <span class="tag">高纤维</span>
+                        </div>
+                        <p>番茄炖牛肉搭配脆爽莴笋片和白米饭，酸甜入味，蔬菜充足，减脂期也能吃得很满足</p>
+                    </div>
+                </div>
+                <div class="recipe-card" onclick="location.href='recipes.html'">
+                    <div class="card-image">
+                        <img src="images/5.jpg" alt="胡萝卜鸡蛋肉末豆角饭">
+                        <span class="calories">270 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>胡萝卜鸡蛋肉末豆角饭</h3>
+                        <div class="tags">
+                            <span class="tag">低GI</span>
+                            <span class="tag">高纤维</span>
+                        </div>
+                        <p>胡萝卜炒蛋搭配肉末豆角，配小米杂粮饭，做法简单，清爽不油腻，饱腹感强</p>
+                    </div>
+                </div>
+                <div class="recipe-card" onclick="location.href='recipes.html'">
+                    <div class="card-image">
+                        <img src="images/6.jpg" alt="香烤鸡腿油麦菜藜麦餐">
+                        <span class="calories">360 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>香烤鸡腿油麦菜藜麦餐</h3>
+                        <div class="tags">
+                            <span class="tag">高蛋白</span>
+                            <span class="tag">均衡营养</span>
+                        </div>
+                        <p>去皮香烤大鸡腿搭配清炒油麦菜和三色藜麦饭，皮脆肉嫩，高蛋白低脂肪，大口吃肉无负担</p>
+                    </div>
+                </div>
+                <div class="recipe-card" onclick="location.href='recipes.html'">
+                    <div class="card-image">
+                        <img src="images/7.jpg" alt="卷心菜滑蛋牛肉木耳饭">
+                        <span class="calories">290 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>卷心菜滑蛋牛肉木耳饭</h3>
+                        <div class="tags">
+                            <span class="tag">低卡</span>
+                            <span class="tag">高纤维</span>
+                        </div>
+                        <p>卷心菜滑蛋搭配胡萝卜木耳炒牛肉，配紫米饭，口感丰富，清淡不腻，减脂友好</p>
+                    </div>
+                </div>
+                <div class="recipe-card" onclick="location.href='recipes.html'">
+                    <div class="card-image">
+                        <img src="images/8.jpg" alt="口蘑牛肉菠菜饭">
+                        <span class="calories">290 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>口蘑牛肉菠菜饭</h3>
+                        <div class="tags">
+                            <span class="tag">低卡</span>
+                            <span class="tag">高纤维</span>
+                        </div>
+                        <p>黑椒口蘑炒牛肉搭配清炒菠菜和白米饭，荤素均衡，低卡高纤维，减脂期经典搭配</p>
+                    </div>
+                </div>
+                <div class="recipe-card" onclick="location.href='recipes.html'">
+                    <div class="card-image">
+                        <img src="images/9.jpg" alt="蜜汁鸡翅黄瓜滑蛋饭">
+                        <span class="calories">310 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>蜜汁鸡翅黄瓜滑蛋饭</h3>
+                        <div class="tags">
+                            <span class="tag">低GI</span>
+                            <span class="tag">解馋友好</span>
+                        </div>
+                        <p>少油版蜜汁鸡翅搭配滑蛋、黄瓜和白米饭，口感香甜，搭配清爽蔬菜，解馋又低负担</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 科学减脂饮食理念 -->
+        <section class="section philosophy">
+            <div class="section-header">
+                <h2><span class="icon">📊</span> 科学减脂饮食理念</h2>
+            </div>
+            <div class="philosophy-grid">
+                <div class="philosophy-item">
+                    <div class="philosophy-icon">🥩</div>
+                    <h3>高蛋白</h3>
+                    <p>增加饱腹感，促进肌肉合成，提高基础代谢</p>
+                </div>
+                <div class="philosophy-item">
+                    <div class="philosophy-icon">🍠</div>
+                    <h3>低GI</h3>
+                    <p>选择低升糖指数食物，平稳血糖，减少脂肪堆积</p>
+                </div>
+                <div class="philosophy-item">
+                    <div class="philosophy-icon">🥗</div>
+                    <h3>均衡营养</h3>
+                    <p>合理搭配蛋白质、碳水、脂肪，营养全面</p>
+                </div>
+                <div class="philosophy-item">
+                    <div class="philosophy-icon">✨</div>
+                    <h3>低负担</h3>
+                    <p>清淡烹饪方式，减少身体消化负担</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 今日三餐参考 -->
+        <section class="section meals">
+            <div class="section-header">
+                <h2><span class="icon">✨</span> 今日三餐参考</h2>
+                <p>一键获取今日饮食灵感</p>
+            </div>
+            <div class="meals-tabs">
+                <button class="meal-tab active" onclick="showMeal('breakfast')">🍳 早餐</button>
+                <button class="meal-tab" onclick="showMeal('lunch')">🍱 午餐</button>
+                <button class="meal-tab" onclick="showMeal('dinner')">🥘 晚餐</button>
+            </div>
+            <div class="meals-content">
+                <div id="breakfast" class="meal-content active">
+                    <div class="meal-card">
+                        <img src="images/燕麦粥+蓝莓+坚果.jpg" alt="早餐推荐">
+                        <div class="meal-info">
+                            <h3>燕麦粥 + 蓝莓 + 坚果</h3>
+                            <p>热量：320大卡 | 蛋白质：15g | 碳水：50g</p>
+                        </div>
+                    </div>
+                    <div class="meal-card">
+                        <img src="images/香蕉坚果燕麦粥.jpg" alt="早餐推荐">
+                        <div class="meal-info">
+                            <h3>香蕉坚果燕麦粥</h3>
+                            <p>热量：300大卡 | 蛋白质：10g | 碳水：55g</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="lunch" class="meal-content">
+                    <div class="meal-card">
+                        <img src="images/香煎鸡胸肉 + 糙米 + 西兰花.jpg" alt="午餐推荐">
+                        <div class="meal-info">
+                            <h3>香煎鸡胸肉 + 糙米 + 西兰花</h3>
+                            <p>热量：420大卡 | 蛋白质：35g | 碳水：45g</p>
+                        </div>
+                    </div>
+                    <div class="meal-card">
+                        <img src="images/三文鱼 + 杂粮饭 + 时蔬.jpg" alt="午餐推荐">
+                        <div class="meal-info">
+                            <h3>三文鱼 + 杂粮饭 + 时蔬</h3>
+                            <p>热量：450大卡 | 蛋白质：30g | 碳水：40g</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="dinner" class="meal-content">
+                    <div class="meal-card">
+                        <img src="images/虾仁豆腐汤 + 凉拌黄瓜.jpg" alt="晚餐推荐">
+                        <div class="meal-info">
+                            <h3>虾仁豆腐汤 + 凉拌黄瓜</h3>
+                            <p>热量：280大卡 | 蛋白质：25g | 碳水：15g</p>
+                        </div>
+                    </div>
+                    <div class="meal-card">
+                        <img src="images/蔬菜鸡胸肉卷 + 番茄.jpg" alt="晚餐推荐">
+                        <div class="meal-info">
+                            <h3>蔬菜鸡胸肉卷 + 番茄</h3>
+                            <p>热量：300大卡 | 蛋白质：28g | 碳水：20g</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 快速入口区 -->
+    <section class="quick-access">
+        <h2>按需求分类</h2>
+        <div class="access-grid">
+            <a href="recipes.html?filter=quick" class="access-item">
+                <div class="access-icon">⏱️</div>
+                <h3>懒人快手餐</h3>
+                <p>10分钟搞定</p>
+            </a>
+            <a href="recipes.html?filter=protein" class="access-item">
+                <div class="access-icon">💪</div>
+                <h3>高蛋白增肌</h3>
+                <p>强化肌肉线条</p>
+            </a>
+            <a href="recipes.html?filter=lowcal" class="access-item">
+                <div class="access-icon">🥬</div>
+                <h3>低卡轻食</h3>
+                <p>清爽无负担</p>
+            </a>
+            <a href="recipes.html?filter=dorm" class="access-item">
+                <div class="access-icon">🏠</div>
+                <h3>学生宿舍简易版</h3>
+                <p>简单易做</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- 底部页脚 -->
+    <footer id="services" class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>关于我们</h3>
+                <p>专注于提供科学、健康的减脂饮食方案，让减肥变得轻松愉快。</p>
+            </div>
+            <div class="footer-section">
+                <h3>联系方式</h3>
+                <p>📧 邮箱：contact@jianzhican.com</p>
+                <p>📞 电话：400-888-8888</p>
+            </div>
+            <div class="footer-section">
+                <h3>饮食小提示</h3>
+                <p>🥛 每天保证充足饮水</p>
+                <p>🥗 多吃新鲜蔬菜水果</p>
+                <p>💤 保证充足睡眠</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 减脂餐食谱. 版权所有 | <a href="#notice">隐私政策</a> | <a href="#notice">服务条款</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // 轮播banner
+        let currentBanner = 0;
+        const bannerSlides = document.querySelectorAll('.banner-slide');
+        const bannerIndicators = document.querySelectorAll('.banner-indicators .indicator');
+        let bannerInterval;
+
+        function showBanner(index) {
+            bannerSlides.forEach((slide, i) => {
+                slide.classList.remove('active');
+                bannerIndicators[i].classList.remove('active');
+            });
+            bannerSlides[index].classList.add('active');
+            bannerIndicators[index].classList.add('active');
+            currentBanner = index;
+        }
+
+        function nextBanner() {
+            currentBanner = (currentBanner + 1) % bannerSlides.length;
+            showBanner(currentBanner);
+        }
+
+        function prevBanner() {
+            currentBanner = (currentBanner - 1 + bannerSlides.length) % bannerSlides.length;
+            showBanner(currentBanner);
+        }
+
+        function goToBanner(index) {
+            showBanner(index);
+        }
+
+        function startBannerAutoPlay() {
+            bannerInterval = setInterval(nextBanner, 4000);
+        }
+
+        const bannerContainer = document.querySelector('.banner-container');
+        bannerContainer.addEventListener('mouseenter', () => clearInterval(bannerInterval));
+        bannerContainer.addEventListener('mouseleave', startBannerAutoPlay);
+        startBannerAutoPlay();
+
+        // 三餐切换
+        function showMeal(mealType) {
+            const mealContents = document.querySelectorAll('.meal-content');
+            const mealTabs = document.querySelectorAll('.meal-tab');
+            
+            mealContents.forEach(content => content.classList.remove('active'));
+            mealTabs.forEach(tab => tab.classList.remove('active'));
+            
+            document.getElementById(mealType).classList.add('active');
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
