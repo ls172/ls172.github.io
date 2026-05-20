@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高蛋白增肌餐食谱大全 - 减脂餐</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/recipes.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="images/logo.png" alt="Logo">
+                <span>减脂餐</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="recipes.html">推荐食谱</a></li>
+                <li><a href="feedback.html">服务反馈</a></li>
+                <li><a href="notice.html">公告</a></li>
+            </ul>
+            <button class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 页面标题 -->
+    <section class="category-header">
+        <div class="container">
+            <h1>高蛋白增肌餐食谱大全</h1>
+            <p>高蛋白、优质碳水、低脂，助力健身增肌</p>
+            <div class="category-badge">适合：健身、增肌、练后餐</div>
+        </div>
+    </section>
+
+    <!-- 食谱列表 -->
+    <section class="recipe-section">
+        <div class="container">
+            <div class="card-grid">
+                <!-- 香煎鸡胸藜麦餐 -->
+                <div class="recipe-card" onclick="openRecipeDetail('香煎鸡胸藜麦餐')">
+                    <div class="card-image">
+                        <img src="images/香煎鸡胸藜麦餐.jpg" alt="香煎鸡胸藜麦餐">
+                        <span class="calories">420 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>香煎鸡胸藜麦餐</h3>
+                        <div class="card-meta">
+                            <span class="meta-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg> 15分钟</span>
+                            <span class="meta-item difficulty easy">简单</span>
+                        </div>
+                        <div class="card-tags">
+                            <span class="tag">高蛋白</span>
+                            <span class="tag">增肌</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 番茄牛肉炖菜 -->
+                <div class="recipe-card" onclick="openRecipeDetail('番茄牛肉炖菜')">
+                    <div class="card-image">
+                        <img src="images/番茄牛肉炖菜.jpg" alt="番茄牛肉炖菜">
+                        <span class="calories">380 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>番茄牛肉炖菜</h3>
+                        <div class="card-meta">
+                            <span class="meta-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg> 25分钟</span>
+                            <span class="meta-item difficulty medium">中等</span>
+                        </div>
+                        <div class="card-tags">
+                            <span class="tag">高蛋白</span>
+                            <span class="tag">低脂</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 虾仁滑蛋盖饭 -->
+                <div class="recipe-card" onclick="openRecipeDetail('虾仁滑蛋盖饭')">
+                    <div class="card-image">
+                        <img src="images/虾仁滑蛋盖饭.jpg" alt="虾仁滑蛋盖饭">
+                        <span class="calories">350 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>虾仁滑蛋盖饭</h3>
+                        <div class="card-meta">
+                            <span class="meta-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg> 12分钟</span>
+                            <span class="meta-item difficulty easy">简单</span>
+                        </div>
+                        <div class="card-tags">
+                            <span class="tag">高蛋白</span>
+                            <span class="tag">优质碳水</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 烤鸡腿肉配时蔬 -->
+                <div class="recipe-card" onclick="openRecipeDetail('烤鸡腿肉配时蔬')">
+                    <div class="card-image">
+                        <img src="images/烤鸡腿肉配时蔬.jpg" alt="烤鸡腿肉配时蔬">
+                        <span class="calories">360 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>烤鸡腿肉配时蔬</h3>
+                        <div class="card-meta">
+                            <span class="meta-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg> 20分钟</span>
+                            <span class="meta-item difficulty medium">中等</span>
+                        </div>
+                        <div class="card-tags">
+                            <span class="tag">高蛋白</span>
+                            <span class="tag">低脂肪</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 牛肉菠菜减脂碗 -->
+                <div class="recipe-card" onclick="openRecipeDetail('牛肉菠菜减脂碗')">
+                    <div class="card-image">
+                        <img src="images/牛肉菠菜减脂碗.jpg" alt="牛肉菠菜减脂碗">
+                        <span class="calories">320 大卡</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>牛肉菠菜减脂碗</h3>
+                        <div class="card-meta">
+                            <span class="meta-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg> 15分钟</span>
+                            <span class="meta-item difficulty easy">简单</span>
+                        </div>
+                        <div class="card-tags">
+                            <span class="tag">高蛋白</span>
+                            <span class="tag">高纤维</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>关于我们</h3>
+                    <p>专注于提供健康、美味的减脂餐食谱</p>
+                </div>
+                <div class="footer-section">
+                    <h3>联系方式</h3>
+                    <p>邮箱：contact@jianzhican.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>关注我们</h3>
+                    <p>获取更多健康饮食资讯</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 减脂餐. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 食谱详情弹窗 -->
+    <div id="recipe-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="recipe-detail"></div>
+        </div>
+    </div>
+
+    <script src="js/pages.js"></script>
+    <script src="js/recipes.js"></script>
+</body>
+</html>
